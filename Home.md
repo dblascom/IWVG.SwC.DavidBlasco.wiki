@@ -4,7 +4,7 @@ Descripción del proyecto: [aquí](https://github.com/miw-upm/IWVG.SwColaborativ
 
 **Equipo**:
 
-David Blasco - SOFTWARE ARCHITECT
-Tamara Jimenez - PROGRAMER 1
-Juan - PROGRAMER 2
-Alberto Bricio - PROGRAMER 3
+David Blasco - SOFTWARE ARCHITECT  
+Tamara Jimenez - PROGRAMER 1  
+Juan - PROGRAMER 2  
+Alberto Bricio - PROGRAMER 3  
