@@ -1,4 +1,4 @@
-## Ampliación User y Fraction
+## Ampliación DecimalCollection y Fraction
 
 1. Ampliar la Clase DecimalCollection con un método.
 No existirá conflicto con otros programadores
