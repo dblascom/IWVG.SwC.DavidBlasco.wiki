@@ -1,6 +1,6 @@
 ## Ampliación User y Fraction
 
-1. Ampliar la Clase User con un método.
+1. Ampliar la Clase Point con un método.
 No existirá conflicto con otros programadores
 
 2. Ampliar la Clase Fraction con un método. 
