@@ -1,4 +1,4 @@
-## Ampliación User y Fraction
+## Ampliación Point y Fraction
 
 1. Ampliar la Clase Point con un método.
 No existirá conflicto con otros programadores
